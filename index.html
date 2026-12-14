@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sneha Singh portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Sneha Singh, a data and analytics engineer. Visitors read about projects in data pipelines, bank risk monitoring, retrieval-based AI and web development, then experience, skills and a research paper, and follow links to code and live demos. Bold mulberry and white page with an illustrated data-quality gate. Also: resume site, CV, developer portfolio.">
+<meta name="claude:search" content="Personal portfolio website of Sneha Singh, a data and analytics engineer. Visitors read about projects in data pipelines, bank risk monitoring and retrieval-based AI, then experience, skills and a research paper, and follow links to code and live demos. Bold mulberry and white page with an illustrated data-quality gate. Also: resume site, CV, developer portfolio.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Sneha Singh is a data and analytics engineer who builds validated data pipelines, risk monitoring and AI tools in Python and SQL.">
 <meta property="og:title" content="Sneha Singh, data and analytics engineer">
@@ -85,9 +85,6 @@ figcaption{font-size:14px;color:var(--soft);margin-top:10px}
 
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:36px}
 .skills h3{font-size:21px;margin-bottom:8px}
-.web{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:32px}
-.web h3{font-size:23px;margin-top:18px}
-.web p{margin-top:8px}
 
 footer{background:var(--deep);color:#fff}
 footer p{margin-top:16px;font-size:18px;color:#ffdfe7}
@@ -98,8 +95,7 @@ footer .acts a:not(.btn){color:#fff;font-weight:600;padding:10px 0}
 .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:620px){
-.grid,.web,.skills,.more li{grid-template-columns:minmax(0,1fr)}
-.facts{gap:12px}.facts dd{font-size:14px}
+.grid,.facts{gap:12px}.facts dd{font-size:14px}
 nav{gap:0 18px}nav a:first-child{width:100%}
 .big{display:none}.small{display:block}
 }
@@ -251,18 +247,6 @@ nav{gap:0 18px}nav a:first-child{width:100%}
   </div>
 </section>
 
-<section class="band pink">
-  <h2>I also build websites</h2>
-  <div class="web">
-    <article><a href="https://codesutra-hotel-template.vercel.app"><img class="shot" src="images/hotel-template.jpg" width="1000" height="625" loading="lazy" alt="Hotel website with a misty lake at sunrise and a booking bar."></a>
-      <h3>Boutique hotel template</h3><p>Booking requests open in WhatsApp with the message already written.</p>
-      <div class="links"><a href="https://codesutra-hotel-template.vercel.app">Visit the hotel demo</a></div></article>
-    <article><a href="https://codesutra-salon-sample.vercel.app"><img class="shot" src="images/salon-template.jpg" width="1000" height="625" loading="lazy" alt="Salon website with a warm, dark interior and a button to view the salon menu."></a>
-      <h3>Salon template</h3><p>All text, prices and colours sit in one file, so a new version is quick to make.</p>
-      <div class="links"><a href="https://codesutra-salon-sample.vercel.app">Visit the salon demo</a></div></article>
-  </div>
-  <figcaption>Built with Next.js, TypeScript and Tailwind CSS. Both businesses are invented for the demos.</figcaption>
-</section>
 </main>
 
 <footer class="band" id="contact">
